@@ -53,13 +53,6 @@ I am an AI Engineer specializing in Generative AI, Large Language Models, Retrie
 
 ---
 
-## GitHub
-
-- [Repositories](https://github.com/Root007x?tab=repositories)
-- [Starred Projects](https://github.com/Root007x?tab=stars)
-
----
-
 ## Connect
 
 I am open to conversations about AI engineering, LLM applications, and automation projects.

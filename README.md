@@ -1,130 +1,271 @@
+<!-- ================= HEADER ================= -->
+
+<div align="center">
+
 # Md. Mahadi Hasan
-### AI Engineer · Generative AI · Agentic Systems · AI Automation
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/mahadi-hasann">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mahadihasanpm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://mahadi-hasan-sage-three.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/Root007x">
-    <img src="https://img.shields.io/badge/GitHub-Root007x-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
+### AI Engineer | Generative AI | Agentic Systems | AI Automation
 
----
+Building intelligent systems that bridge modern AI research and real-world applications.
 
-## About Me
+<br/>
 
-I'm an AI Engineer focused on building practical, production-oriented AI systems — from intelligent retrieval pipelines to autonomous agents and workflow automation.
+<a href="https://www.linkedin.com/in/mahadi-hasann">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:mahadihasanpm@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://mahadi-hasan-sage-three.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-My work revolves around connecting modern AI capabilities with real-world applications, emphasizing scalable architectures, reliable APIs, and maintainable engineering practices.
+<br/><br/>
 
-- **Focus:** Generative AI, Agentic AI, RAG, and AI Automation
-- **LLM Engineering:** Fine-tuning, model integration, evaluation, and inference
-- **AI Systems:** Retrieval pipelines, multi-agent workflows, and intelligent applications
-- **Backend Engineering:** Python, FastAPI, REST APIs, and asynchronous processing
-- **Infrastructure:** Docker, AWS, CI/CD, and MLOps
+<img src="https://komarev.com/ghpvc/?username=Root007x&style=flat-square&color=6EE7B7&label=PROFILE+VIEWS"/>
 
-> Building intelligent systems that solve real problems — not just prototypes.
+</div>
 
 ---
 
-## Technical Expertise
+## `01 / ABOUT ME`
 
-### AI & Generative AI
+I'm an AI Engineer passionate about designing and developing intelligent software systems powered by modern AI technologies.
+
+My work focuses on Generative AI, Large Language Models, Retrieval-Augmented Generation, Agentic AI, and automation — transforming complex ideas into practical, scalable applications.
+
+I enjoy working across the AI engineering lifecycle, from data processing and model experimentation to backend development, deployment, and production integration.
+
+**What I focus on:**
+
+- Building production-oriented LLM applications and RAG systems.
+- Designing intelligent agents and multi-agent workflows.
+- Fine-tuning language models using parameter-efficient techniques.
+- Developing scalable AI-powered APIs and backend services.
+- Automating business processes through intelligent workflows.
+- Deploying and maintaining AI applications using modern infrastructure.
+
+> My philosophy: Build with intelligence. Engineer with purpose. Deliver real impact.
+
+---
+
+## `02 / CORE EXPERTISE`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Generative AI
+
+- Large Language Models
+- Prompt Engineering
+- LLM Fine-tuning
+- LoRA / QLoRA / PEFT
+- Model Evaluation
+- Inference Optimization
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Agentic AI
+
+- LangChain
+- LangGraph
+- LlamaIndex
+- Multi-Agent Systems
+- Tool Calling
+- Workflow Orchestration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 Retrieval & Knowledge Systems
+
+- Retrieval-Augmented Generation
+- Semantic Search
+- Hybrid Retrieval
+- Vector Search
+- Embedding Models
+- RAG Evaluation
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ AI & Backend Engineering
+
+- FastAPI
+- REST API Development
+- Asynchronous Processing
+- AI Service Integration
+- Workflow Automation
+- Production Deployment
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03 / TECHNOLOGY STACK`
+
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,java&theme=dark"/>
 </p>
 
-### LLM Engineering & Agentic Systems
+### AI / ML / Deep Learning
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-256D5A?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-0D9488?style=flat-square" />
-  <img src="https://img.shields.io/badge/LoRA-0F766E?style=flat-square" />
-  <img src="https://img.shields.io/badge/QLoRA-0F766E?style=flat-square" />
-  <img src="https://img.shields.io/badge/PEFT-0F766E?style=flat-square" />
-</p>
-
-### Vector Databases & Data
-
-<p>
-  <img src="https://img.shields.io/badge/FAISS-4285F4?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-</p>
-
-### Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,js,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" />
-  <img src="https://img.shields.io/badge/Webhooks-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-00B4D8?style=flat-square"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
+### LLM Engineering & Fine-tuning
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-256D5A?style=flat-square"/>
+<img src="https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/LoRA-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/QLoRA-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/PEFT-0F766E?style=flat-square"/>
+</p>
+
+### Vector Databases & Storage
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/FAISS-4285F4?style=flat-square&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square"/>
+</p>
+
+### Backend & Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,html,css,bootstrap,tailwind&theme=dark"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/Webhooks-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
 </p>
 
 ### Automation & Orchestration
 
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Workflow%20Automation-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/ETL%20Pipelines-334155?style=flat-square" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Workflow%20Automation-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/ETL%20Pipelines-334155?style=flat-square"/>
 </p>
 
-### Databases & Infrastructure
+### Cloud, DevOps & MLOps
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,docker,git,github,githubactions&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions&theme=dark"/>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLOps-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/MLOps-FF6F00?style=flat-square"/>
+</p>
+
+### Development Environment
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,jupyter&theme=dark"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square"/>
 </p>
 
 ---
 
-## GitHub Analytics
+## `04 / ENGINEERING MINDSET`
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Root007x&show_icons=true&hide_border=true&theme=transparent&bg_color=0D1117&title_color=6EE7B7&icon_color=6EE7B7&text_color=C9D1D9&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Root007x&layout=compact&hide_border=true&theme=transparent&bg_color=0D1117&title_color=6EE7B7&text_color=C9D1D9&langs_count=8" />
-</p>
+<table>
+<tr>
+<td align="center" width="33%">
 
-<p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Root007x&theme=dark&hide_border=true&background=0D1117&ring=6EE7B7&fire=34D399&currStreakLabel=6EE7B7" />
-</p>
+### 01
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Root007x&bg_color=0D1117&color=6EE7B7&line=34D399&point=6EE7B7&area=true&hide_border=true&custom_title=Contribution%20Activity" />
-</p>
+**Architect**
+
+Design scalable AI architectures and intelligent systems.
+
+</td>
+<td align="center" width="33%">
+
+### 02
+
+**Engineer**
+
+Build reliable APIs, pipelines, and autonomous workflows.
+
+</td>
+<td align="center" width="33%">
+
+### 03
+
+**Deploy**
+
+Turn experiments into maintainable real-world applications.
+
+</td>
+</tr>
+</table>
 
 ---
 
-<p align="center">
-  <i>Interested in Generative AI, intelligent automation, and building systems that make a difference.</i>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=Root007x&style=flat-square&color=6EE7B7&label=Profile+Views" />
-</p>
+## `05 / LET'S CONNECT`
+
+I'm always interested in discussing Generative AI, Agentic Systems, AI Engineering, and opportunities to build meaningful technology.
+
+<div align="center">
+
+### Let's build something intelligent.
+
+<br/>
+
+<a href="mailto:mahadihasanpm@gmail.com">
+  <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-6EE7B7?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Root007x">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/mahadi-hasann">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="https://mahadi-hasan-sage-three.vercel.app/">Portfolio</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Root007x&style=flat-square&color=6EE7B7&label=THANKS+FOR+VISITING"/>
+
+<br/><br/>
+
+<sub>Designed & engineered with curiosity and purpose.</sub>
+
+</div>

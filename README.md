@@ -55,8 +55,6 @@ I am an AI Engineer specializing in Generative AI, Large Language Models, Retrie
 
 ## Connect
 
-I am open to conversations about AI engineering, LLM applications, and automation projects.
-
 - **LinkedIn:** [linkedin.com/in/mahadi-hasann](https://www.linkedin.com/in/mahadi-hasann)
 - **Portfolio:** [mahadi-hasan-sage-three.vercel.app](https://mahadi-hasan-sage-three.vercel.app/)
 - **Email:** [mahadihasanpm@gmail.com](mailto:mahadihasanpm@gmail.com)
